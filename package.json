@@ -1,0 +1,16 @@
+{
+  "name": "xml",
+  "version": "1.0.0",
+  "description": "Estudo para automatização de xml",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Bernardo",
+  "license": "ISC",
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "xmlbuilder2": "^4.0.3"
+  }
+}
